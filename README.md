@@ -7,12 +7,13 @@ A button chart for playing any melody on the ocarina in *The Legend of Zelda: Oc
 ## How it works
 
 The ocarina in the game has five base notes:
+classic mode
 
 | Button | Note |
 | ------ | ---- |
-| L      | D5   |
-| R      | F5   |
-| A      | A5   |
+| R      | D5   |
+| A      | F5   |
+| B      | A5   |
 | Y      | B5   |
 | X      | D6   |
 
