@@ -10,8 +10,9 @@ A button chart for playing any melody on the ocarina in *The Legend of Zelda: Oc
 Note-to-Button Mapping (Lowest to Highest Pitch)
 
 
-Pitch / Note	Normal	Classic
-D5 (Lowest)	      L	       R
+Pitch / Note    |	Normal  |	Classic
+
+D5 (Lowest)     |	  L	           R
 F5	              R	       B
 A5	              A        A
 B5	              Y	       X
