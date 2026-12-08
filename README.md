@@ -29,15 +29,15 @@ The notes most C major songs need, from C5 to E6 plus B♭. The first method use
 
 | Note      | Buttons        | Alternative    |
 | --------- | -------------- | -------------- |
-| C5        | L⇩             | —              |
-| D5        | L              | —              |
-| E5        | L⇧             | R + D-pad down |
-| F5        | R              | —              |
-| G5        | A⇩             | R⇧             |
-| A5        | A              | —              |
-| B♭5 / A♯5 | Y + D-pad down | A + D-pad up   |
-| B5        | Y              | —              |
-| C6        | X⇩             | Y + D-pad up   |
+| C5        | B⇩             | —              |
+| D5        | B              | —              |
+| E5        | B⇧             | B + D-pBd down |
+| F5        | B              | —              |
+| G5        | B⇩             | B⇧             |
+| B5        | B              | —              |
+| B♭5 / B♯5 | X + D-pBd down | B + D-pBd up   |
+| B5        | X              | —              |
+| C6        | X⇩             | X + D-pBd up   |
 | D6        | X              | —              |
 | E6        | X⇧             | —              |
 
