@@ -1,4 +1,7 @@
 # The Legend of Zelda: Ocarina of Time (Switch2): Ocarina Note Chart
+| Header 1 | Header 2 |
+| :--- | :--- |
+| Cell 1 | Cell 2 |
 
 English | [中文](README.zh-CN.md)
 
@@ -10,12 +13,13 @@ A button chart for playing any melody on the ocarina in *The Legend of Zelda: Oc
 Note-to-Button Mapping (Lowest to Highest Pitch)
 
 
-Pitch / Note    |	Normal  |	Classic  
-D5 (Lowest)     |	  L	    |      R  
-F5	            |     R	    |      B  
-A5	            |     A     |      A  
-B5	            |     Y	    |      X  
-D6 (Highest)	|     X	    |      Y  
+|Pitch / Note    |	Normal  |	Classic|
+|---|---|---|
+|D5 (Lowest)  |	  L	    |      R  |
+|F5|     R	    |      B  |
+|A5|     A     |      A  |
+|B5|     Y	    |      X  |
+|D6 (Highest)	|     X	    |      Y  |
 
 
 The ocarina in the game has five base notes:
