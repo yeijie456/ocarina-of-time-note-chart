@@ -45,7 +45,7 @@ The notes most C major songs need, from C5 to E6 plus B♭. The first method use
 | E5        | R⇧             | 
 | F5        | B              | 
 | G5        | A⇩             | 
-| B5        | A              | 
+| A5        | A              | 
 | B♭5 / B♯5 | Y + D-pad down | 
 | B5        | Y              |
 | C6        | X⇩             | 
