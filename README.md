@@ -23,8 +23,8 @@ The ocarina in the game has five base notes:
 | Button | Note |
 | ------ | ---- |
 | R      | D5   |
-| A      | F5   |
-| B      | A5   |
+| B      | F5   |
+| A      | A5   |
 | Y      | B5   |
 | X      | D6   |
 
@@ -32,7 +32,7 @@ You can change the pitch while playing:
 
 - **⇧** = hold the **Left Stick** fully **up**: raises the note by a whole step
 - **⇩** = hold the **Left Stick** fully **down**: lowers the note by a whole step
-- **↑/↓** = **D-pad up / down**: raises / lowers the note by a half step
+- **↑/↓** = **RB / RT **: raises / lowers the note by a half step
 
 ## C major chart
 
