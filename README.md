@@ -15,8 +15,8 @@ Note-to-Button Mapping (Lowest to Highest Pitch)
 |D5 (Lowest)     |	   L	|      R    |
 |F5              |     R	|      B    |
 |A5              |     A    |      A    |
-|B5              |     Y	|      X    |
-|D6 (Highest)	 |     X	|      Y    |
+|B5              |     Y	|      Y    |
+|D6 (Highest)	 |     X	|      X    |
 
 
 The ocarina in the game has five base notes:
