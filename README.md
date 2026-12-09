@@ -58,14 +58,14 @@ All 17 notes the ocarina can play in tune. To transcribe a song, pick a key that
 
 | Note      | Left Stick method |
 | --------- | ----------------- | 
-| C5        | B⇩                |               
+| C5        | R⇩                |               
 | C♯5 / D♭5 | —                 |  
-| D5        | B                 |             
+| D5        | R                 |             
 | D♯5 / E♭5 | —                 |      
-| E5        | B⇧                |       
+| E5        | R⇧                |       
 | F5        | B                 |                   
 | F♯5 / G♭5 | —                 |          
-| G5        | A⇩ oB B⇧          |              
+| G5        | A⇩ or B⇧          |              
 | G♯5 / A♭5 | —                 |        
 | A5        | A                 |                    
 | A♯5 / B♭5 | —                 |  
@@ -84,7 +84,7 @@ Beethoven's theme uses six notes. **C6** can be either **Y↑** or **X⇩**, cho
 
 | Note    | D5  | G5  | A5  | B5  | C6    | D6  |
 | ------- | --- | --- | --- | --- | ----- | --- |
-| Buttons | B   | A⇩  | A   | Y   | Y↑/Y⇩ | Y   |
+| Buttons | R   | A⇩  | A   | Y   | Y↑/Y⇩ | Y   |
 
 **Phrase 1**
 
@@ -104,7 +104,7 @@ Buttons: Y  Y  Y↑ Y  │ Y  Y↑ Y  A  │ A⇩ A⇩ A  Y  │ A  – A⇩ A�
 
 ```
 Notes:   A5 A5 B5 G5 │ A5 B5-C6 B5 G5 │ A5 B5-C6 B5 A5 │ G5 A5 D5
-Buttons: A  A  Y  A⇩ │ A  Y-Y↑  Y  A⇩ │ A  Y-Y↑  Y  A  │ A⇩ A  B
+Buttons: A  A  Y  A⇩ │ A  Y-Y↑  Y  A⇩ │ A  Y-Y↑  Y  A  │ A⇩ A  R
 ```
 
 **Phrase 4** (same as phrase 2)
