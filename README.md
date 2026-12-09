@@ -20,8 +20,6 @@ Note-to-Button Mapping (Lowest to Highest Pitch)
 
 
 The ocarina in the game has five base notes:
-classic mode (XBOX Layout)
-
 | Button | Note |
 | ------ | ---- |
 | R      | D5   |
